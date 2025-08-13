@@ -1,0 +1,83 @@
+﻿@model UserProfilViewModel
+@{
+    ViewData["Title"] = "الملف الشخصي";
+}
+
+<div class="container mt-4">
+    <!-- بيانات المستخدم -->
+    <div class="card shadow-lg border-0 mb-4">
+        <div class="card-header bg-primary text-white">
+            <h3 class="mb-0">👤  Profile</h3>
+        </div>
+        <div class="card-body">
+            <p><strong>Username:</strong> @Model.UserName</p>
+            <p><strong>Email:</strong> @Model.Email</p>
+            <p><strong> Phone:</strong> @Model.UserPhone</p>
+        </div>
+    </div>
+
+    <!-- الطلبات السابقة -->
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
+            <h4 class="mb-0">📦 الطلبات السابقة</h4>
+        </div>
+        <div class="card-body">
+            @if (Model.orders.Any())
+            {
+                foreach (var order in Model.orders)
+                {
+                    <div class="border rounded p-3 mb-4 bg-light">
+                        <div class="d-flex justify-content-between">
+                            <div>
+                                <strong>Name :</strong> @order.FirstName @order.LastName <br />
+                                <strong>Address:</strong> @order.Address، @order.City، @order.Government <br />
+                                <strong>Quantity:</strong> @order.Quantity
+                            </div>
+                            <form method="post" asp-action="DeleteOrder" asp-controller="UserProfil" asp-route-id="@order.OrderId">
+                                <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('هل أنت متأكد من حذف هذا الطلب؟')">🗑 حذف</button>
+                            </form>
+                        </div>
+
+                        <hr />
+
+                        <!-- تفاصيل المنتجات -->
+                        <div class="row">
+                            @foreach (var product in order.Products)
+                            {
+                                <div class="col-md-4 mb-3">
+                                    <div class="card h-100 shadow-sm">
+                                        <img src="@product.PhotoUrl" class="card-img-top" style="height:200px;object-fit:cover;" alt="@product.Name" />
+                                        <div class="card-body">
+                                            <h5 class="card-title">@product.Name</h5>
+                                            <p class="card-text">
+                                                <strong>السعر:</strong> @product.Price جنيه <br />
+                                                <strong>اللون:</strong> @product.Color <br />
+                                                <strong>المقاس:</strong> @product.Size <br />
+                                                <small class="text-muted">@product.Description</small>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="alert alert-warning">لا توجد طلبات حتى الآن.</div>
+            }
+        </div>
+    </div>
+</div>
+
+<!-- تحسين المظهر -->
+<style>
+    body {
+        background-color: black;
+    }
+
+    .card-header h3, .card-header h4 {
+        margin: 0;
+    }
+</style>

@@ -1,0 +1,137 @@
+﻿@model List<OnlineShops.ViewModel.GetByCategory>
+
+@{
+    ViewData["Title"] = "CategoryMen";
+}
+
+<style>
+    body {
+        background-color: #000; /* خلفية سوداء */
+        color: #fff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .card {
+        transition: transform 0.3s ease;
+        border-radius: 12px;
+        overflow: hidden;
+        background-color: #222;
+        color: #fff;
+        width: 80%; /* تصغير الكارت */
+        margin: auto;
+    }
+
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+        }
+
+    .card-img-top {
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .card-body {
+        padding: 0.75rem 1rem;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+        font-weight: bold;
+    }
+
+    .card-text {
+        font-size: 0.9rem;
+        margin-bottom: 0.4rem;
+    }
+</style>
+<
+@* <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+ *@
+<form method="get" action="/Filter/FilterProduct" class="bg-light p-3 rounded shadow-sm">
+    <div class="row g-3">
+
+        
+        <div class="col-md-2">
+            <input type="text" name="Name" class="form-control" placeholder="Product Name">
+        </div>
+
+        
+        <div class="col-md-2">
+            <input type="text" name="Description" class="form-control" placeholder="Description">
+        </div>
+
+      
+        <div class="col-md-2">
+            <input type="number" name="Price" class="form-control" placeholder="Price">
+        </div>
+
+      
+        <div class="col-md-2">
+            <select name="Color" class="form-select">
+                <option value="">Color</option>
+                <option value="أحمر">Red</option>
+                <option value="أزرق">Blue</option>
+                <option value="أسود">Black</option>
+                <option value="أبيض">White</option>
+                <option value="بتقالى">Oringe</option>
+              
+
+            </select>
+        </div>
+
+        <div class="col-md-2">
+            <select name="Size" class="form-select">
+                <option value="">Size</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="2XL">2XL</option>
+                <option value="3XL">3XL</option>
+                <option value="4XL">4XL</option>
+            </select>
+        </div>
+
+       
+        <div class="col-md-2 d-grid">
+            <button type="submit" class="btn btn-primary">Apply Filters</button>
+        </div>
+    </div>
+</form>
+
+
+
+<div class="container mt-4">
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <a asp-controller="ShowById" asp-action="DeatilsForProduct" asp-route-id="@item.Id" style="text-decoration:none; color:inherit;">
+                    <div class="card">
+                        @if (item.PhotoUrl != null && item.PhotoUrl.Any())
+                        {
+                            <img src="@item.PhotoUrl.First()" class="card-img-top" alt="Product Image" />
+                        }
+
+                        <div class="card-body">
+                            <h5 class="card-title">@item.Name</h5>
+                            <p class="card-text"><strong>Price:</strong> @item.Price جنيه</p>
+                            <p class="card-text"><strong>Color:</strong> @item.Color</p>
+                            <p class="card-text"><strong>Size:</strong> @item.Size</p>
+                            <a asp-controller="Cart" asp-action="AddCart"
+                               asp-route-id="@item.Id"
+                               class="btn btn-success">
+                                🛒 أضف إلى السلة
+                            </a>
+
+
+                        </div>
+                       
+
+                    </div>
+                </a>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,66 @@
+﻿@model OnlineShops.ViewModel.GetByCategory
+
+<div class="container mt-5">
+    <div class="card shadow-lg p-4 rounded-4" style="background-color: #1c1c1c; color: white;">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold">@Model.Name</h2>
+        </div>
+
+        <div class="row align-items-center">
+           
+            <div class="col-md-5 mb-4">
+                @if (Model.PhotoUrl != null && Model.PhotoUrl.Any())
+                {
+                    <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner rounded-4 shadow-sm border">
+                            @for (int i = 0; i < Model.PhotoUrl.Count; i++)
+                            {
+                                var photo = Model.PhotoUrl[i];
+                                <div class="carousel-item @(i == 0 ? "active" : "")">
+                                    <img src="@photo" class="d-block w-100"
+                                         style="max-height: 400px; object-fit: contain;" alt="Product Image @(i + 1)" />
+                                </div>
+                            }
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                }
+                else
+                {
+                    <img src="~/images/no-image.png" alt="No Image" class="img-fluid rounded border w-100" />
+                }
+            </div>
+
+            <!-- بيانات المنتج -->
+            <div class="col-md-7">
+                <p><strong>Price:</strong> <span class="text-success fw-bold">@Model.Price جنيه</span></p>
+                <p><strong>Description:</strong> @Model.Description</p>
+                <p><strong>Category:</strong> @Model.Category</p>
+                <p><strong>Color:</strong> @Model.Color</p>
+                
+
+                <div class="mt-4 d-flex gap-3">
+                    <a asp-action="EnterYourOrder"
+                       asp-controller="CreateOrder"
+                       asp-route-productId="@Model.Id"
+                       class="btn btn-success px-4">
+                        <i class="bi bi-cart-plus"></i> Add Order
+                    </a>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="DeleteItem" asp-controller="Delete" asp-route-Id="@Model.Id" class="btn btn-danger px-4">
+                            <i class="bi bi-trash"></i> Delete
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

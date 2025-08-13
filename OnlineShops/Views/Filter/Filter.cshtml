@@ -1,0 +1,32 @@
+﻿@model List<OnlineShops.ViewModel.GetByCategory>
+@{
+    ViewData["Title"] = "Filter";
+}
+
+<h1>Filter</h1>
+
+<div class="container mt-4">
+    <div class="row">
+        @foreach (var item in Model)
+        {
+            <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                <a asp-controller="ShowById" asp-action="DeatilsForProduct" asp-route-id="@item.Id" style="text-decoration:none; color:inherit;">
+                    <div class="card">
+                        @if (item.PhotoUrl != null && item.PhotoUrl.Any())
+                        {
+                            <img src="@item.PhotoUrl.First()" class="card-img-top" alt="Product Image" />
+                        }
+
+                        <div class="card-body">
+                            <h5 class="card-title">@item.Name</h5>
+                            <p class="card-text"><strong>Price:</strong> @item.Price جنيه</p>
+                            <p class="card-text"><strong>Color:</strong> @item.Color</p>
+                            <p class="card-text"><strong>Size:</strong> @item.Size</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        }
+       
+    </div>
+</div>

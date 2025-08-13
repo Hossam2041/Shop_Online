@@ -1,0 +1,41 @@
+﻿@model OnlineShops.Models.Order
+
+@{
+    ViewData["Title"] = "Checkout";
+}
+
+<h2>إتمام الطلب</h2>
+
+<form asp-action="Checkout" method="post">
+    <div class="form-group">
+        <label>الاسم الأول</label>
+        <input asp-for="FirstName" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label>الاسم الأخير</label>
+        <input asp-for="LastName" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label>العنوان</label>
+        <input asp-for="Address" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label>المدينة</label>
+        <input asp-for="City" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label>المحافظة</label>
+        <input asp-for="Government" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label>رقم الهاتف</label>
+        <input asp-for="Phone" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-success">تأكيد الطلب</button>
+</form>

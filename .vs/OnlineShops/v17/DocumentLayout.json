@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\OnlineShops\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\views\\showbyid\\showdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\views\\showbyid\\showdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\views\\cart\\message.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\views\\cart\\message.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\views\\orders\\showallorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\views\\orders\\showallorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\controllers\\addproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\controllers\\addproductcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\controllers\\userprofilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\controllers\\userprofilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\views\\userprofil\\profil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\views\\userprofil\\profil.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\viewmodel\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\viewmodel\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\viewmodel\\addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\viewmodel\\addorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|d:\\project\\onlineshops\\onlineshops\\viewmodel\\userprofilviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B9223CE-0B28-4F7D-B0AF-816D875C7DBD}|OnlineShops\\OnlineShops.csproj|solutionrelative:onlineshops\\viewmodel\\userprofilviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShowDetails.cshtml",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\ShowById\\ShowDetails.cshtml",
+              "RelativeDocumentMoniker": "OnlineShops\\Views\\ShowById\\ShowDetails.cshtml",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\ShowById\\ShowDetails.cshtml",
+              "RelativeToolTip": "OnlineShops\\Views\\ShowById\\ShowDetails.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T21:12:15.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShowAllOrders.cshtml",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\Orders\\ShowAllOrders.cshtml",
+              "RelativeDocumentMoniker": "OnlineShops\\Views\\Orders\\ShowAllOrders.cshtml",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\Orders\\ShowAllOrders.cshtml",
+              "RelativeToolTip": "OnlineShops\\Views\\Orders\\ShowAllOrders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T20:57:56.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddProductController.cs",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\Controllers\\AddProductController.cs",
+              "RelativeDocumentMoniker": "OnlineShops\\Controllers\\AddProductController.cs",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\Controllers\\AddProductController.cs",
+              "RelativeToolTip": "OnlineShops\\Controllers\\AddProductController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T16:42:08.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Message.cshtml",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\Cart\\Message.cshtml",
+              "RelativeDocumentMoniker": "OnlineShops\\Views\\Cart\\Message.cshtml",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\Cart\\Message.cshtml",
+              "RelativeToolTip": "OnlineShops\\Views\\Cart\\Message.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:36:26.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OnlineShops\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OnlineShops\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAIwEUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T13:06:50.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\ViewModel\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "OnlineShops\\ViewModel\\ProductViewModel.cs",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\ViewModel\\ProductViewModel.cs",
+              "RelativeToolTip": "OnlineShops\\ViewModel\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:40:01.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Profil.cshtml",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\UserProfil\\Profil.cshtml",
+              "RelativeDocumentMoniker": "OnlineShops\\Views\\UserProfil\\Profil.cshtml",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\Views\\UserProfil\\Profil.cshtml",
+              "RelativeToolTip": "OnlineShops\\Views\\UserProfil\\Profil.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwCMAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T16:23:27.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserProfilController.cs",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\Controllers\\UserProfilController.cs",
+              "RelativeDocumentMoniker": "OnlineShops\\Controllers\\UserProfilController.cs",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\Controllers\\UserProfilController.cs",
+              "RelativeToolTip": "OnlineShops\\Controllers\\UserProfilController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T16:14:04.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddOrder.cs",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\ViewModel\\AddOrder.cs",
+              "RelativeDocumentMoniker": "OnlineShops\\ViewModel\\AddOrder.cs",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\ViewModel\\AddOrder.cs",
+              "RelativeToolTip": "OnlineShops\\ViewModel\\AddOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T14:23:28.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserProfilViewModel.cs",
+              "DocumentMoniker": "D:\\Project\\OnlineShops\\OnlineShops\\ViewModel\\UserProfilViewModel.cs",
+              "RelativeDocumentMoniker": "OnlineShops\\ViewModel\\UserProfilViewModel.cs",
+              "ToolTip": "D:\\Project\\OnlineShops\\OnlineShops\\ViewModel\\UserProfilViewModel.cs",
+              "RelativeToolTip": "OnlineShops\\ViewModel\\UserProfilViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T14:21:33.683Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
