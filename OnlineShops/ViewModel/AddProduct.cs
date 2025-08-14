@@ -6,6 +6,7 @@ namespace OnlineShops.ViewModel
 {
     public class AddProduct
     {
+       
         [Required]
         
         public int ? CategoryId { get; set; }

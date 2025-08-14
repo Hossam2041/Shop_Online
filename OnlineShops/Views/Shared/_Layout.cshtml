@@ -65,12 +65,24 @@
                             </span>
                         </a>
 
-                       @if(User.IsInRole("Admin")){
-                        <a asp-controller="Orders" asp-action="Index" class="btn btn-primary">عرض الطلبات</a>
-                       }
-                        <a href="/UserProfil/ShowProfil" class="btn btn-outline-light rounded-circle p-2" title="البروفايل">
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <a asp-controller="Orders" asp-action="Index" class="btn btn-primary btn-sm" title="عرض الطلبات">
+                                <i class="fas fa-box"></i>
+                            </a>
+                        }
+
+                        <a href="/UserProfil/ShowProfil" class="btn btn-outline-light btn-sm rounded-circle p-1" title="البروفايل">
                             <i class="fas fa-user"></i>
                         </a>
+
+                        <form asp-controller="Regsister" asp-action="Signout" method="post" style="display:inline;">
+                            <button type="submit" class="btn btn-danger btn-sm" title="تسجيل خروج">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </button>
+                        </form>
+
+
                     }
                     else
                     {

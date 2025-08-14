@@ -37,8 +37,15 @@ namespace OnlineShops.Controllers
         [HttpPost]
         public async Task<IActionResult> SaveProduct(AddProduct product)
         {
-            
-            if(product !=null)
+            var userIdString = User.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value;
+
+            if (string.IsNullOrEmpty(userIdString))
+                return Content("لم يتم العثور على معرف المستخدم.");
+
+            if (!int.TryParse(userIdString, out int userId))
+                return Content("معرف المستخدم غير صالح.");
+
+            if (product !=null)
             {
                 if (product.CategoryId == null)
                 {
@@ -54,6 +61,7 @@ namespace OnlineShops.Controllers
                 }
                 var enterdata = new Product()
                 {
+                    UserId= userId,
                     Name = product.Name,
                     Price = product.Price,
                     Description = product.Description,

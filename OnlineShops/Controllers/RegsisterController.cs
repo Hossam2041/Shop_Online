@@ -46,11 +46,13 @@ namespace OnlineShops.Controllers
 
             return View("Regsister", reg);
         }
-       
+
+        [HttpPost]
         public async Task<IActionResult> Signout()
         {
             await _signInManager.SignOutAsync();
-            return View("Regsister");
+            return RedirectToAction("Account", "Login");
         }
+
     }
 }
